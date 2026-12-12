@@ -87,3 +87,15 @@ Kaplan–Meier без признаков, CoxPH (стандартизация, a
 ## Итоги
 
 Лучшее ранжирование дают агрегаты поведения (IAUC 0,649 у Cox и 0,655 у RSF против 0,500 у KM). Эмбеддинги сети Петри агрегаты не улучшают, без времени по IAUC и AP не отличаются от простых счётчиков событий. Добавление времени в позиции и переходы сети прироста не дало. IBS и AUPRC почти одинаковы у всех моделей и для выбора признаков здесь малоинформативны.
+
+# Порядок
+
+data.py -> sepsis2019_hourly.pkl
+eda.py -> eda_out/
+landmark.py -> landmark.pkl
+features.py -> X_ti.pkl, X_beh.pkl
+counts.py -> X_counts.pkl
+petri.py -> X_petri.pkl, petri_net.png
+petri_time.py -> X_petri_time.pkl
+baseline.py -> baselines.pkl, baselines.csv
+metrics.py -> metrics.csv, metrics_paired.csv
